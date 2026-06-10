@@ -1,0 +1,131 @@
+/* Part1 */
+#BigBody {
+  width: 100vw;
+  height: 4982px;
+  background-color: #151515;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  top: 96px;
+}
+#P1 {
+  width: 1920px;
+  height: 44px;
+  background-color: #f5f5f7cc;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+#Aplleicon {
+  width: 30px;
+  height: 44px;
+  background-image: url(./ApplePic/logo.png);
+  background-size: cover;
+}
+.headertext {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+}
+#searchpic {
+  width: 15px;
+  height: 44px;
+  background-image: url(./ApplePic/SVG\ \(1\).png);
+  background-size: cover;
+}
+#packpic {
+  width: 30px;
+  height: 44px;
+  background-image: url(./ApplePic/Item.png);
+  background-size: cover;
+}
+/* Frame12 */
+#frame12body {
+  width: 1920px;
+  height: 2100px;
+  background-color: aquamarine;
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+#P1two {
+  width: 1920px;
+  height: 52px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#P1twotext {
+  font-size: 14px;
+  font-weight: 400;
+  color: #1d1d1f;
+}
+
+#fr12one {
+  width: 1920px;
+  height: 692px;
+  background-image: url(./ApplePic/Figure\ \(4\).png);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+#fr12two {
+  width: 1920px;
+  height: 692px;
+  background-image: url(./ApplePic/fr12two.png);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+#fr12three {
+  width: 1920px;
+  height: 692px;
+  background-image: url(./ApplePic/fr123.png);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+.fr12head {
+  width: 405px;
+  height: 172px;
+  background-color: orange;
+  margin-top: 61px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  
+}
+.boy1text {
+  width: 405px;
+  height: 60px;
+  font-size: 52px;
+  font-weight: 600;
+  color: #f5f5f7;
+  text-align: center;
+}
+.boy1 {
+  width: 405px;
+  height: 60px;
+  display: flex;
+  background-color: palevioletred;
+  align-items: center;justify-content: center;
+}
+.boy2{
+width: 405px;height: 48px;background-color: pink;display: flex;align-items: center;justify-content: center;
+}
+.boy2text{
+font-size: 24px;font-weight: 400;color: #F5F5F7;
+}
+.button{
+width: 207px;height: 44px;background-color: rebeccapurple;
+}
+#fr12three{
+display: flex;align-items: center;
+}
+#boy3box{
+width: 405px;height: 164px;background-color: hotpink;margin-top: 379px;
+}
