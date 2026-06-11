@@ -339,8 +339,261 @@
   background-color: gold;
   margin-left: 386px;
   margin-top: 424px;
-  display: flex;justify-content: center;
+  display: flex;
+  justify-content: center;
 }
-#h1lasttext{
-font-size: 16px;font-weight: 500;color: #0090F7 #BA62FC #F2416B #F55600;
+#h1lasttext {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0090f7 #ba62fc #f2416b #f55600;
+}
+#h2 {
+  width: 238px;
+  height: 44px;
+
+  margin-top: 401px;
+  margin-left: 352px;
+}
+#h2t {
+  width: 370px;
+  height: 25px;
+
+  margin-top: 0px;
+  margin-left: 286px;
+}
+#h2button {
+  width: 199px;
+  height: 40px;
+  margin-top: 10px;
+  margin-left: 371px;
+  display: flex;
+  justify-content: space-between;
+}
+#Air {
+  font-size: 36px;
+  font-weight: 600;
+  color: #f5f5f7;
+  text-align: center;
+}
+#Now {
+  font-size: 18px;
+  font-weight: 400;
+  color: #f5f5f7;
+  text-align: center;
+}
+#h3 {
+  width: 322px;
+  height: 146px;
+
+  margin-top: 58px;
+  margin-left: 310px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  justify-content: space-between;
+}
+#h3boy1 {
+  width: 322px;
+  min-height: 90px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+#h3boy2 {
+  width: 199px;
+  min-height: 40px;
+
+  position: absolute;
+  margin-top: 106px;
+  display: flex;
+  gap: 16px;
+}
+#wbody {
+  width: 152px;
+  height: 61px;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#thinbody {
+  width: 322px;
+  height: 25px;
+}
+#wheader {
+  width: 152px;
+  height: 39px;
+  display: flex;
+  justify-content: space-between;
+}
+#vector {
+  width: 26.35px;
+  height: 32px;
+  background-image: url(./ApplePic/Vector.png);
+  background-size: cover;
+}
+#watchb {
+  width: 121px;
+  height: 39px;
+}
+#Watch {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+#serbody {
+  width: 152px;
+  height: 18px;
+}
+#ser {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+#thin {
+  font-size: 18px;
+  font-weight: 400;
+  color: #1d1d1f;
+  text-align: center;
+}
+#learn3 {
+  width: 115px;
+  height: 40px;
+  background-color: #0071e3;
+  border-radius: 40px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#buy3 {
+  width: 68px;
+  height: 40px;
+  border-radius: 40px;
+  color: #2997ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: #2997ff solid 1px;
+}
+#h4body {
+  width: 370px;
+  height: 121px;
+
+  margin-top: 48px;
+  margin-left: 286px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+#mackbody {
+  width: 370px;
+  height: 71px;
+  background-image: url(./ApplePic/Frame\ 8.png);
+  background-size: cover;
+}
+#h4buttonb {
+  width: 199px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+#h5body {
+  width: 322px;
+  height: 146px;
+
+  margin-top: 58.5px;
+  margin-left: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+#h5headerb {
+  width: 322px;
+  height: 39px;
+
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+#h5vector {
+  width: 26px;
+  height: 32px;
+  background-image: url(./ApplePic/Vector.png);
+  background-size: cover;
+}
+#h5vectorr {
+  width: 161px;
+  height: 39px;
+}
+#trade {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+#get {
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+  color: #1d1d1f;
+}
+#h5text {
+  width: 322px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#h5button {
+  width: 167px;
+  height: 40px;
+  background-color: #0071e3;
+  position: absolute;
+  top: 106px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#get2 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+}
+#h6body {
+  width: 322px;
+  height: 149px;
+  background-color: #ba62fc;
+  margin-top: 58px;
+  margin-left: 310px;
+  display: flex;align-items: center;flex-direction: column;position: relative;
+}
+#h6header {
+  width: 322px;
+  height: 39px;
+  background-color: #f55600;
+}
+#h6text {
+  width: 322px;
+  min-height: 54px;
+  background-color: gold;
+}
+#h6button {
+  width: 246px;
+  height: 40px;
+  background-color: greenyellow;position: absolute;top: 109px;
 }
